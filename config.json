@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "imjasonh/setup-crane",
+    "synced_tag": "v0.7",
+    "synced_commit": "feee3b6bb0d4c68370f256a4502498c9227e5c6b",
+    "archived": false
+  }
+}
